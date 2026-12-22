@@ -1,0 +1,36 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  max-width: 1920px;
+}
+body .hero_hanner {
+  width: 100%;
+  height: 100vh;
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+}
+body .hero_hanner img {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+body .sec_two {
+  display: flex;
+  z-index: 2;
+  position: relative;
+  flex-direction: row;
+  padding: 3rem;
+  gap: 1rem;
+  margin-top: 100vh;
+  background-color: rgb(255, 255, 255);
+  border-radius: 5rem 5rem 0 0;
+}
+body .sec_two .border {
+  border: 1px solid black;
+}/*# sourceMappingURL=style.css.map */
