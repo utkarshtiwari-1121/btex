@@ -1,1 +1,11 @@
-/*# sourceMappingURL=style.css.map */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --heading-font: 40px;
+  --sub-heading-font: 25px;
+  --body-font: 16px;
+}/*# sourceMappingURL=style.css.map */
