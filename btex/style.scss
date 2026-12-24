@@ -5,6 +5,7 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+  line-height: 1.2;
 }
 :root {
   --heading-font: 40px;
@@ -14,7 +15,29 @@
   --heading-font-family: "Manrope", sans-serif;
   --body-font-family: "Inter", sans-serif;
   --padding: 1.5rem;
+  --bg-color: #004f46;
 }
+
+.button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 5px;
+  border-radius: 5px;
+  background-color: var(--bg-color);
+  font-size: var(--body-font);
+  color: white;
+  cursor: pointer;
+  border: none;
+  & > img {
+    width: 10px;
+    height: auto;
+    object-fit: cover;
+    filter: invert(1);
+  }
+}
+
 body {
   font-family: var(--body-font-family);
 
@@ -22,7 +45,7 @@ body {
     padding: 0 20px;
     margin-top: 10px;
     position: fixed;
-    z-index: 1;
+    z-index: 3;
     height: 1.4rem;
     width: 100%;
     .container {
@@ -48,12 +71,14 @@ body {
   .bg_img {
     width: 100vw;
     height: 100vh;
-    position: relative;
+    position: sticky;
+    top: 0;
     & > img {
-      width: 100vw;
-    //   height: 100vh;
+      width: 100%;
+      //   height: 100vh;
       object-fit: cover;
-      position: fixed;
+      position: absolute;
+      height: 100%;
       inset: 0;
       z-index: -1;
     }
@@ -77,8 +102,8 @@ body {
     justify-content: center;
     align-items: center;
     .content_container {
-      height: fit-content;
-      position: fixed;
+      height: 100%;
+      //   position: fixed;
       width: 100%;
       padding: var(--padding);
       display: flex;
@@ -113,21 +138,10 @@ body {
         }
 
         button {
-          display: flex;
-          align-items: center;
-          justify-content: center;
-          font-size: var(--body-font);
-          gap: 10px;
-          padding: 5px;
-          border-radius: 5px;
           background-color: white;
           color: black;
-          cursor: pointer;
-          border: none;
           & > img {
-            width: 10px;
-            height: auto;
-            object-fit: cover;
+            filter: invert(0);
           }
         }
       }
@@ -165,7 +179,71 @@ body {
       .border {
         width: 100%;
         height: 1px;
-        background-color: #000000;
+        // background-color: #000000;
+        background-color: var(--bg-color);
+      }
+    }
+  }
+  .sec_three {
+    position: relative;
+    background-color: white;
+    padding: var(--padding);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    .container_one {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 10px;
+      h5 {
+        font-size: var(--small-font);
+      }
+      h2 {
+        font-size: var(--heading-font);
+        font-family: var(--heading-font-family);
+      }
+    }
+    .container_two {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-top: 1.5rem;
+
+      .container_grn {
+        display: flex;
+        background-color: var(--bg-color);
+        padding: var(--padding);
+        border-radius: 35px;
+        gap: 10px;
+        h2 {
+          font-size: var(--sub-heading-font);
+          font-family: var(--heading-font-family);
+        }
+        p {
+          font-size: var(--body-font);
+          font-weight: 200;
+        }
+        .img_container {
+          width: 50%;
+          //   aspect-ratio: 16 / 9;
+          height: auto;
+          & > img {
+            width: 100%;
+            aspect-ratio: 5/4;
+            // aspect-ratio: 16 / 9;
+            object-fit: cover;
+            border-radius: 17px;
+          }
+        }
+        & > div {
+          display: flex;
+          gap: 10px;
+          color: white;
+          flex-direction: column;
+          justify-content: center;
+        }
       }
     }
   }
