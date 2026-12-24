@@ -13,6 +13,7 @@
   --small-font: 14px;
   --heading-font-family: "Manrope", sans-serif;
   --body-font-family: "Inter", sans-serif;
+  --padding: 1.5rem;
 }
 body {
   font-family: var(--body-font-family);
@@ -21,7 +22,7 @@ body {
     padding: 0 20px;
     margin-top: 10px;
     position: fixed;
-    z-index: 100;
+    z-index: 1;
     height: 1.4rem;
     width: 100%;
     .container {
@@ -33,27 +34,26 @@ body {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      background-color: rgba(0, 0, 0, 0.514);
+      background-color: #00000080;
       .logo {
         width: 100%;
         height: auto;
         & > img {
           height: 100%;
-          //   width: 3rem;
           object-fit: cover;
         }
       }
     }
   }
   .bg_img {
-    width: 100%;
-    height: 100dvh;
+    width: 100vw;
+    height: 100vh;
     position: relative;
     & > img {
-      width: 100%;
-      height: 100%;
+      width: 100vw;
+    //   height: 100vh;
       object-fit: cover;
-      position: absolute;
+      position: fixed;
       inset: 0;
       z-index: -1;
     }
@@ -78,8 +78,9 @@ body {
     align-items: center;
     .content_container {
       height: fit-content;
+      position: fixed;
       width: 100%;
-      padding: 1.5rem;
+      padding: var(--padding);
       display: flex;
       flex-direction: column;
       justify-content: center;
@@ -123,13 +124,48 @@ body {
           color: black;
           cursor: pointer;
           border: none;
-          // outline: none;
           & > img {
             width: 10px;
             height: auto;
             object-fit: cover;
           }
         }
+      }
+    }
+  }
+
+  .sec_two {
+    padding: var(--padding);
+    background-color: white;
+    z-index: 2;
+    border-radius: 4rem 4rem 0 0;
+    position: relative;
+
+    .container {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 16px;
+
+      .content {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+        h3 {
+          font-size: var(--sub-heading-font);
+          font-family: var(--heading-font-family);
+        }
+        p {
+          font-size: var(--body-font);
+        }
+      }
+
+      .border {
+        width: 100%;
+        height: 1px;
+        background-color: #000000;
       }
     }
   }
