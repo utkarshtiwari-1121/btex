@@ -6,9 +6,9 @@
     <link rel="stylesheet" href="style.css" />
   </head>
   <link
-  rel="stylesheet"
-  href="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.css"
-/>
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.css"
+  />
 
   <body>
     <header>
@@ -161,29 +161,82 @@
         <div class="swiper mySwiper">
           <div class="swiper-wrapper wrapper">
             <div class="swiper-slide slide">
-                
-                <img src="/asset/img/Where_we_trade.jpg" alt="">
+              <img src="/asset/img/Where_we_trade.jpg" alt="" />
 
-                <h3>Soft & Agricultural Commodities</h3>
-            
+              <h3>Soft & Agricultural Commodities</h3>
             </div>
             <div class="swiper-slide slide">
-                
-                <img src="/asset/img/Where_we_trade.jpg" alt="">
+              <img src="/asset/img/Where_we_trade.jpg" alt="" />
 
-                <h3>Soft & Agricultural Commodities</h3>
-            
+              <h3>Soft & Agricultural Commodities</h3>
+            </div>
+
+            <div class="swiper-slide slide">
+              <img src="/asset/img/Where_we_trade.jpg" alt="" />
+
+              <h3>Soft & Agricultural Commodities</h3>
             </div>
 
             <!-- <div class="swiper-slide">Slide 2</div>
             <div class="swiper-slide">Slide 3</div>
             <div class="swiper-slide">Slide 4</div> -->
           </div>
-          <div class="swiper-button-next"></div>
-          <div class="swiper-button-prev"></div>
+        </div>
+
+        <div class="slider_controls">
+          <div class="slider_nav">
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-button-next"></div>
+          </div>
+
+          <button class="button">
+            See our initial portfolio
+            <img src="/asset/img/arrow.svg" alt="" />
+          </button>
         </div>
       </div>
     </div>
+
+    <footer class="footer_container">
+      <div class="footer_bg">
+        <img src="/asset/img/footer_2.jpeg" alt="" />
+
+        <div class="footer_content">
+          <div class="logo_dec">
+            <img src="/asset/img/logo_grn.png" alt="" />
+            <p>
+              Catalyzing Africa's trade. Connecting African production to
+              regional and global markets.
+            </p>
+          </div>
+          <div class="links">
+            <div class="footer-col">
+              <h3>Company</h3>
+              <ul>
+                <li><a href="#">About us</a></li>
+              </ul>
+            </div>
+
+            <div class="footer-col">
+              <h3>Business</h3>
+              <ul>
+                <li><a href="#">What we do</a></li>
+              </ul>
+            </div>
+
+            <div class="footer-col">
+              <h3>Connect</h3>
+              <ul>
+                <li><a href="#">Contact</a></li>
+                <li><a href="#">Instagram</a></li>
+                <li><a href="#">LinkedIn</a></li>
+                <li><a href="#">X</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
 
     <!-- Swiper JS -->
     <script src="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.js"></script>
@@ -191,6 +244,8 @@
     <!-- Initialize Swiper -->
     <script>
       var swiper = new Swiper(".mySwiper", {
+        slidesPerView: 1, // adjust as needed (e.g. 2 or 3)
+        spaceBetween: 24, // gap between cards in px
         navigation: {
           nextEl: ".swiper-button-next",
           prevEl: ".swiper-button-prev",

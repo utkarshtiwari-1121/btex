@@ -15,6 +15,8 @@
   --heading-font-family: "Manrope", sans-serif;
   --body-font-family: "Inter", sans-serif;
   --padding: 1.5rem;
+  --padding_x: 0 1.5rem;
+  --golden: #c0a77f;
   --bg-color: #004f46;
 }
 
@@ -42,7 +44,7 @@ body {
   font-family: var(--body-font-family);
 
   header {
-    padding: 0 20px;
+    padding: var(--padding_x);
     margin-top: 10px;
     position: fixed;
     z-index: 3;
@@ -71,6 +73,7 @@ body {
   .bg_img {
     width: 100vw;
     height: 100vh;
+    z-index: 0;
     position: sticky;
     top: 0;
     & > img {
@@ -80,7 +83,6 @@ body {
       position: absolute;
       height: 100%;
       inset: 0;
-      z-index: -1;
     }
   }
   .ham_menu {
@@ -96,7 +98,6 @@ body {
     position: relative;
     // bottom: 10%;
     width: 100%;
-    // z-index: 44;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -151,7 +152,7 @@ body {
   .sec_two {
     padding: var(--padding);
     background-color: white;
-    z-index: 3;
+    z-index: 2;
     border-radius: 4rem 4rem 0 0;
     position: relative;
 
@@ -271,15 +272,20 @@ body {
     .content_two {
       position: relative;
       background-color: white;
-      padding: var(--padding);
+      height: fit-content;
+      padding-bottom: var(--padding);
 
       .swiper {
         width: 100%;
         // height: 100%;
+        position: relative;
+        padding: var(--padding);
+
+        // height: calc(100% + 44px);
       }
       .swiper-wrapper {
-        &.wrapper{
-            height: auto;
+        &.wrapper {
+          height: auto;
         }
       }
 
@@ -304,9 +310,8 @@ body {
             aspect-ratio: 9 / 10;
             object-fit: cover;
             border-radius: 20px;
-
           }
-          h3{
+          h3 {
             font-size: var(--sub-heading-font);
             font-family: var(--heading-font-family);
             text-align: left;
@@ -319,6 +324,97 @@ body {
         width: 100%;
         height: 100%;
         object-fit: cover;
+      }
+
+      .slider_controls {
+        display: flex;
+        justify-content: space-between;
+        padding: var(--padding_x);
+
+        .slider_nav {
+          display: flex;
+          gap: 1rem;
+          .swiper-button-prev,
+          .swiper-button-next {
+            position: static;
+            background-color: var(--golden);
+            padding: 10px;
+            margin-top: auto;
+            width: 37px;
+            height: 37px;
+            --swiper-navigation-color: white;
+          }
+        }
+        .button {
+          background-color: var(--golden);
+        }
+      }
+    }
+  }
+
+  footer {
+    z-index: 1;
+    position: relative;
+
+    .footer_bg {
+      width: 100%;
+      height: 100vh;
+      position: relative;
+      padding: var(--padding);
+      & > img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        position: absolute;
+        inset: 0;
+        z-index: 0;
+      }
+
+      .footer_content {
+        position: relative;
+        display: flex;
+        gap: 1.5rem;
+        flex-direction: column;
+
+        .logo_dec {
+          display: flex;
+          gap: 10px;
+          width: 100%;
+
+          & > img {
+            flex: 1 1 0;
+            width: 0;
+            object-fit: contain;
+          }
+
+          & > p {
+            flex: 2 1 0;
+          }
+        }
+
+        .links {
+          display: grid;
+          grid-template-columns: repeat(3, 1fr);
+          gap: 10px;
+          .footer-col {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+
+            ul {
+              list-style: none;
+
+              li {
+                margin-bottom: 10px;
+
+                a {
+                  text-decoration: none;
+                  color: black;
+                }
+              }
+            }
+          }
+        }
       }
     }
   }
