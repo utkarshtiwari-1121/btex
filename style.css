@@ -327,6 +327,7 @@ body .sec_four .content_two .slider_controls .slider_nav .swiper-button-next {
   margin-top: auto;
   width: 37px;
   height: 37px;
+  z-index: 1;
   --swiper-navigation-color: white;
 }
 body .sec_four .content_two .slider_controls .button {
