@@ -74,10 +74,13 @@ body header .container .logo > img {
 }
 body .bg_img {
   width: 100vw;
-  height: 100vh;
+  height: 100dvh;
   z-index: 0;
   position: sticky;
   top: 0;
+  overflow: hidden;
+  isolation: isolate;
+  transform: translateZ(0);
 }
 body .bg_img > img {
   width: 100%;
@@ -86,6 +89,7 @@ body .bg_img > img {
   position: absolute;
   height: 100%;
   inset: 0;
+  z-index: 0;
 }
 body .ham_menu {
   width: 20px;
@@ -98,6 +102,7 @@ body .ham_menu > img {
 body .hero_content {
   height: 100%;
   position: relative;
+  z-index: 1;
   width: 100%;
   display: flex;
   flex-direction: column;
@@ -149,9 +154,11 @@ body .hero_content .content_container .content button > img {
 body .sec_two {
   padding: var(--padding);
   background-color: white;
-  z-index: 2;
   border-radius: 4rem 4rem 0 0;
   position: relative;
+  z-index: 2;
+  isolation: isolate;
+  transform: translateZ(0);
 }
 body .sec_two .container {
   display: flex;
@@ -182,6 +189,9 @@ body .sec_three {
   position: relative;
   background-color: white;
   padding: var(--padding);
+  z-index: 2;
+  isolation: isolate;
+  transform: translateZ(0);
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -239,6 +249,13 @@ body .sec_three .container_two .container_grn > div {
   flex-direction: column;
   justify-content: center;
 }
+body .sec_four {
+  z-index: 2;
+  position: relative;
+  background-color: white;
+  isolation: isolate;
+  transform: translateZ(0);
+}
 body .sec_four .content_one {
   position: relative;
   background-color: white;
@@ -264,6 +281,8 @@ body .sec_four .content_two {
   height: -moz-fit-content;
   height: fit-content;
   padding-bottom: var(--padding);
+  z-index: 2;
+  position: relative;
 }
 body .sec_four .content_two .swiper {
   width: 100%;
@@ -334,8 +353,10 @@ body .sec_four .content_two .slider_controls .button {
   background-color: var(--golden);
 }
 body footer {
-  z-index: 1;
+  z-index: 2;
   position: relative;
+  isolation: isolate;
+  transform: translateZ(0);
 }
 body footer .footer_bg {
   width: 100%;
