@@ -4,15 +4,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
     <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.css"
+    />
   </head>
-  <link
-    rel="stylesheet"
-    href="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.css"
-  />
 
   <body>
     <header>
-      <div class="container">
+      <div class="container mob">
         <div class="logo">
           <img src="asset/img/logo.png" alt="" />
         </div>
@@ -21,10 +21,41 @@
           <img src="asset/img/ham.svg" alt="" />
         </div>
       </div>
+
+      <div class="desk">
+
+
+        <div class="header_desk">
+
+          <div class="logo">
+              <img src="asset/img/logo.png" alt="Logo">
+          </div>
+          <div class="links">
+              <ul>
+                  <li><a href="#">Home</a></li>
+                  <li><a href="#">About</a></li>
+                  <li><a href="#">Services</a></li>
+                  <li><a href="#">Contact</a></li>
+              </ul>
+  
+          </div>
+          <button class="cta">
+              Partner with us
+          </button>
+        </div>
+  
+      </div>
     </header>
 
     <div class="bg_img">
-      <img src="asset/img/mob_hero.webp" alt="" />
+      <picture>
+        <source srcset="asset/img/mob_hero.webp" media="(max-width: 768px)">
+        <img src="asset/img/hero.jpg" alt="">
+      </picture>
+      <div class="overlay">
+
+      </div>
+      <!-- <img src="asset/img/mob_hero.webp" alt="" /> -->
       <div class="hero_content">
         <div class="content_container">
           <div class="content first_content">
@@ -182,23 +213,33 @@
           </div>
         </div>
 
-        <div class="slider_controls">
-          <div class="slider_nav">
-            <div class="swiper-button-prev"></div>
-            <div class="swiper-button-next"></div>
-          </div>
+        <div class="slider_container">
+          <div class="swiper-pagination progressline"></div>
 
-          <button class="button">
-            See our initial portfolio
-            <img src="asset/img/arrow.svg" alt="" />
-          </button>
+          <div class="slider_controls">
+            <div class="slider_nav">
+              <div class="swiper-button-prev"></div>
+              <div class="swiper-button-next"></div>
+            </div>
+
+            <button class="button">
+              See our initial portfolio
+              <img src="asset/img/arrow.svg" alt="" />
+            </button>
+          </div>
         </div>
       </div>
     </div>
 
     <footer class="footer_container">
       <div class="footer_bg">
-        <img src="asset/img/footer_2.2.jpeg" alt="" />
+        <picture>
+          <source
+            srcset="asset/img/footer_2.2.jpeg"
+            media="(max-width: 768px)"
+          />
+          <img src="asset/img/footer_desk.jpeg" alt="" />
+        </picture>
         <div class="overlay"></div>
 
         <div class="footer_content">
@@ -245,10 +286,32 @@
     <script>
       var swiper = new Swiper(".mySwiper", {
         slidesPerView: 1, // adjust as needed (e.g. 2 or 3)
-        spaceBetween: 24, // gap between cards in px
+        spaceBetween: 20, // gap between cards in px
+        breakpointsBase: "container",
+        pagination: {
+          el: ".swiper-pagination",
+          type: "progressbar",
+        },
+
         navigation: {
           nextEl: ".swiper-button-next",
           prevEl: ".swiper-button-prev",
+        },
+
+        breakpoints: {
+          430: {
+            slidesPerView: 1.5,
+            spaceBetween: 20,
+          },
+          500: {
+            slidesPerView: 2,
+            spaceBetween: 20,
+          },
+          1024: {
+            slidesPerView: 3,
+            spaceBetween: 20,
+          },
+
         },
       });
     </script>
