@@ -297,8 +297,6 @@ body {
         // height: 100%;
         position: relative;
         padding: var(--padding);
-
-        // height: calc(100% + 44px);
       }
       .swiper-wrapper {
         &.wrapper {
@@ -312,7 +310,7 @@ body {
         background: #444;
         display: flex;
         justify-content: center;
-        align-items: center;
+        // align-items: center;
         &.slide {
           display: flex;
           background: var(--bg-color);
@@ -321,10 +319,11 @@ body {
           width: 100%;
           border-radius: 30px;
           color: white;
+          height: auto;
           gap: 10px;
           img {
             width: 100%;
-            aspect-ratio: 9 / 10;
+            aspect-ratio: 1 / 1;
             object-fit: cover;
             border-radius: 20px;
           }
@@ -332,15 +331,9 @@ body {
             font-size: var(--sub-heading-font);
             font-family: var(--heading-font-family);
             text-align: left;
+            // min-height: calc(2 * 1.2em);
           }
         }
-      }
-
-      .swiper-slide img {
-        display: block;
-        width: 100%;
-        height: 100%;
-        object-fit: cover;
       }
 
       .slider_controls {
@@ -441,6 +434,10 @@ body {
             display: flex;
             flex-direction: column;
             gap: 10px;
+            h3 {
+              font-size: var(--body-font);
+              // font-weight: 600;
+            }
 
             ul {
               list-style: none;
