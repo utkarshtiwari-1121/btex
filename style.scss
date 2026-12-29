@@ -26,6 +26,7 @@
   --padding_x: 0 clamp(1.5rem, -0.4rem + 9.5vw, 11rem);
   --golden: #c0a77f;
   --bg-color: #004f46;
+  --white: rgb(255 255 255 / 95%);
 }
 
 .button {
@@ -51,7 +52,19 @@
 body {
   font-family: var(--body-font-family);
   font-size: var(--body-font);
-  color: rgba(0, 0, 0, 0.718);
+  p,
+  a {
+    color: rgba(0, 0, 0, 0.521);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    color: rgba(0, 0, 0, 0.703);
+  }
   // max-width: 1920px;
   // margin: 0 auto;
 
@@ -148,15 +161,18 @@ body {
       gap: 16rem;
       .content {
         width: 100%;
-        color: white;
+        color: var(--white);
 
         &.first_content {
           font-family: var(--heading-font-family);
           p {
+            color: var(--white);
+
             font-size: var(--body-font);
           }
           h2 {
             font-size: var(--heading-font);
+            color: var(--white);
           }
         }
         &.second_content {
@@ -165,10 +181,13 @@ body {
           align-items: flex-start;
           gap: 16px;
           p {
+            color: var(--white);
+
             font-size: var(--body-font);
           }
           h3 {
             font-size: var(--body-font);
+            color: var(--white);
           }
         }
 
@@ -262,10 +281,12 @@ body {
         h2 {
           font-size: var(--sub-heading-font);
           font-family: var(--heading-font-family);
+          color: var(--white);
         }
         p {
           font-size: var(--body-font);
           font-weight: 200;
+          color: var(--white);
         }
         .img_container {
           width: 50%;
@@ -284,7 +305,7 @@ body {
         & > div {
           display: flex;
           gap: 10px;
-          color: white;
+          color: var(--white);
           flex-direction: column;
           justify-content: center;
           flex: 1;
@@ -355,7 +376,7 @@ body {
           flex-direction: column;
           // width: 100%;
           border-radius: 35px;
-          color: white;
+          color: var(--white);
           height: auto;
           gap: 10px;
           // max-width: 500px;
@@ -369,6 +390,8 @@ body {
             font-size: var(--sub-heading-font);
             font-family: var(--heading-font-family);
             text-align: left;
+            color: var(--white);
+
             // min-height: calc(2 * 1.2em);
           }
         }
@@ -427,6 +450,7 @@ body {
         font-family: var(--heading-font-family);
       }
       p {
+        // color: white;
       }
     }
     .cards {
@@ -455,11 +479,18 @@ body {
           display: flex;
           flex-direction: column;
           gap: 16px;
-          color: white;
+          color: var(--white);
           padding: 1.5rem;
           padding-top: 0;
           h3 {
             font-size: var(--sub-heading-font);
+            color: var(--white);
+          }
+          h4 {
+            color: var(--white);
+          }
+          p {
+            color: var(--white);
           }
         }
       }
@@ -487,14 +518,16 @@ body {
         display: flex;
         flex-direction: column;
         gap: 10px;
-        color: white;
+        color: var(--white);
 
         h3 {
           font-size: var(--body-font);
+          color: var(--white);
         }
         h2 {
           font-size: var(--sub-heading-font);
           font-family: var(--heading-font-family);
+          color: var(--white);
         }
       }
       button {
@@ -592,7 +625,7 @@ body {
 
                 a {
                   text-decoration: none;
-                  color: black;
+                  // color: black;
                 }
               }
             }

@@ -22,6 +22,7 @@
   --padding_x: 0 clamp(1.5rem, -0.4rem + 9.5vw, 11rem);
   --golden: #c0a77f;
   --bg-color: #004f46;
+  --white: rgb(255 255 255 / 95%);
 }
 
 .button {
@@ -48,7 +49,18 @@
 body {
   font-family: var(--body-font-family);
   font-size: var(--body-font);
-  color: rgba(0, 0, 0, 0.718);
+}
+body p,
+body a {
+  color: rgba(0, 0, 0, 0.521);
+}
+body h1,
+body h2,
+body h3,
+body h4,
+body h5,
+body h6 {
+  color: rgba(0, 0, 0, 0.703);
 }
 body header {
   padding: var(--padding_x);
@@ -139,16 +151,18 @@ body .hero_content .content_container {
 }
 body .hero_content .content_container .content {
   width: 100%;
-  color: white;
+  color: var(--white);
 }
 body .hero_content .content_container .content.first_content {
   font-family: var(--heading-font-family);
 }
 body .hero_content .content_container .content.first_content p {
+  color: var(--white);
   font-size: var(--body-font);
 }
 body .hero_content .content_container .content.first_content h2 {
   font-size: var(--heading-font);
+  color: var(--white);
 }
 body .hero_content .content_container .content.second_content {
   display: flex;
@@ -157,10 +171,12 @@ body .hero_content .content_container .content.second_content {
   gap: 16px;
 }
 body .hero_content .content_container .content.second_content p {
+  color: var(--white);
   font-size: var(--body-font);
 }
 body .hero_content .content_container .content.second_content h3 {
   font-size: var(--body-font);
+  color: var(--white);
 }
 body .hero_content .content_container .content button {
   background-color: white;
@@ -245,10 +261,12 @@ body .sec_three .container_two .container_grn {
 body .sec_three .container_two .container_grn h2 {
   font-size: var(--sub-heading-font);
   font-family: var(--heading-font-family);
+  color: var(--white);
 }
 body .sec_three .container_two .container_grn p {
   font-size: var(--body-font);
   font-weight: 200;
+  color: var(--white);
 }
 body .sec_three .container_two .container_grn .img_container {
   width: 50%;
@@ -266,7 +284,7 @@ body .sec_three .container_two .container_grn .img_container > img {
 body .sec_three .container_two .container_grn > div {
   display: flex;
   gap: 10px;
-  color: white;
+  color: var(--white);
   flex-direction: column;
   justify-content: center;
   flex: 1;
@@ -330,7 +348,7 @@ body .sec_four .content_two .swiper-slide.slide {
   padding: 1rem;
   flex-direction: column;
   border-radius: 35px;
-  color: white;
+  color: var(--white);
   height: auto;
   gap: 10px;
 }
@@ -345,6 +363,7 @@ body .sec_four .content_two .swiper-slide.slide h3 {
   font-size: var(--sub-heading-font);
   font-family: var(--heading-font-family);
   text-align: left;
+  color: var(--white);
 }
 body .sec_four .content_two .slider_container .progressline {
   display: none;
@@ -419,12 +438,19 @@ body .sec_five .cards .card .content {
   display: flex;
   flex-direction: column;
   gap: 16px;
-  color: white;
+  color: var(--white);
   padding: 1.5rem;
   padding-top: 0;
 }
 body .sec_five .cards .card .content h3 {
   font-size: var(--sub-heading-font);
+  color: var(--white);
+}
+body .sec_five .cards .card .content h4 {
+  color: var(--white);
+}
+body .sec_five .cards .card .content p {
+  color: var(--white);
 }
 body .sec_six {
   position: relative;
@@ -447,14 +473,16 @@ body .sec_six .emailer .text {
   display: flex;
   flex-direction: column;
   gap: 10px;
-  color: white;
+  color: var(--white);
 }
 body .sec_six .emailer .text h3 {
   font-size: var(--body-font);
+  color: var(--white);
 }
 body .sec_six .emailer .text h2 {
   font-size: var(--sub-heading-font);
   font-family: var(--heading-font-family);
+  color: var(--white);
 }
 body .sec_six .emailer button {
   background-color: var(--golden);
@@ -535,7 +563,6 @@ body footer .footer_bg .footer_content .links .footer-col ul li {
 }
 body footer .footer_bg .footer_content .links .footer-col ul li a {
   text-decoration: none;
-  color: black;
 }
 
 @media (min-width: 592px) {
