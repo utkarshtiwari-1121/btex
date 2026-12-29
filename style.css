@@ -16,6 +16,7 @@
   --body-font-family: "Inter", sans-serif;
   --padding: clamp(1.5rem, 1.0455rem + 2.2727vw, 2.5rem)
     clamp(1.5rem, -0.715rem + 7.4611vw, 6rem);
+  --margin-top: clamp(1.5rem, 1.0455rem + 2.2727vw, 2.5rem);
   --padding-top: clamp(1.5rem, 1.0455rem + 2.2727vw, 2.5rem);
   --padding-right: clamp(1.5rem, -0.715rem + 7.4611vw, 6rem);
   --padding_x: 0 clamp(1.5rem, 1.0455rem + 2.2727vw, 2.5rem);
@@ -273,6 +274,7 @@ body .sec_four {
   background-color: white;
   isolation: isolate;
   transform: translateZ(0);
+  padding-bottom: var(--margin-top);
 }
 body .sec_four .content_one {
   position: relative;
@@ -323,7 +325,7 @@ body .sec_four .content_two .swiper-slide.slide {
   background: var(--bg-color);
   padding: 1rem;
   flex-direction: column;
-  border-radius: 30px;
+  border-radius: 35px;
   color: white;
   height: auto;
   gap: 10px;
@@ -364,6 +366,93 @@ body .sec_four .content_two .slider_container .slider_controls .slider_nav .swip
   --swiper-navigation-color: white;
 }
 body .sec_four .content_two .slider_container .slider_controls .button {
+  background-color: var(--golden);
+}
+body .sec_five {
+  position: relative;
+  background-color: white;
+  padding: var(--padding);
+  z-index: 2;
+  isolation: isolate;
+  transform: translateZ(0);
+  display: flex;
+  flex-direction: column;
+  gap: var(--margin-top);
+}
+body .sec_five .text {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+body .sec_five .text h2 {
+  font-size: var(--heading-font);
+  font-family: var(--heading-font-family);
+}
+body .sec_five .cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--margin-top);
+}
+body .sec_five .cards .card {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--bg-color);
+  border-radius: 30px;
+}
+body .sec_five .cards .card .img {
+  width: 100%;
+  height: auto;
+}
+body .sec_five .cards .card .img > img {
+  width: 100%;
+  height: auto;
+  -o-object-fit: cover;
+     object-fit: cover;
+  padding: 1.5rem;
+  border-radius: 50px;
+}
+body .sec_five .cards .card .content {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  color: white;
+  padding: 1.5rem;
+  padding-top: 0;
+}
+body .sec_five .cards .card .content h3 {
+  font-size: var(--sub-heading-font);
+}
+body .sec_six {
+  position: relative;
+  background-color: white;
+  padding: var(--padding);
+  z-index: 2;
+  isolation: isolate;
+  transform: translateZ(0);
+}
+body .sec_six .emailer {
+  display: flex;
+  flex-direction: column;
+  gap: var(--margin-top);
+  align-items: flex-start;
+  background-color: var(--bg-color);
+  padding: 1.5rem;
+  border-radius: 35px;
+}
+body .sec_six .emailer .text {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  color: white;
+}
+body .sec_six .emailer .text h3 {
+  font-size: var(--body-font);
+}
+body .sec_six .emailer .text h2 {
+  font-size: var(--sub-heading-font);
+  font-family: var(--heading-font-family);
+}
+body .sec_six .emailer button {
   background-color: var(--golden);
 }
 body footer {

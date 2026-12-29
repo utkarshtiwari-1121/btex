@@ -20,6 +20,7 @@
   // form 1.5rem to 2.5rem from 1024 to 320 and 1.5rem to 6rem from 475 to 1440
   --padding: clamp(1.5rem, 1.0455rem + 2.2727vw, 2.5rem)
     clamp(1.5rem, -0.715rem + 7.4611vw, 6rem);
+  --margin-top: clamp(1.5rem, 1.0455rem + 2.2727vw, 2.5rem);
   --padding-top: clamp(1.5rem, 1.0455rem + 2.2727vw, 2.5rem);
   --padding-right: clamp(1.5rem, -0.715rem + 7.4611vw, 6rem);
   --padding_x: 0 clamp(1.5rem, 1.0455rem + 2.2727vw, 2.5rem);
@@ -293,6 +294,7 @@ body {
     background-color: white;
     isolation: isolate;
     transform: translateZ(0);
+    padding-bottom: var(--margin-top);
 
     .content_one {
       position: relative;
@@ -346,7 +348,7 @@ body {
           padding: 1rem;
           flex-direction: column;
           // width: 100%;
-          border-radius: 30px;
+          border-radius: 35px;
           color: white;
           height: auto;
           gap: 10px;
@@ -394,6 +396,103 @@ body {
             background-color: var(--golden);
           }
         }
+      }
+    }
+  }
+
+  .sec_five {
+    position: relative;
+    background-color: white;
+    padding: var(--padding);
+    z-index: 2;
+    isolation: isolate;
+    transform: translateZ(0);
+    display: flex;
+    flex-direction: column;
+    gap: var(--margin-top);
+    .text {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      h5 {
+      }
+      h2 {
+        font-size: var(--heading-font);
+        font-family: var(--heading-font-family);
+      }
+      p {
+      }
+    }
+    .cards {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--margin-top);
+      .card {
+        display: flex;
+        flex-direction: column;
+        // gap: 10px;
+        background-color: var(--bg-color);
+        border-radius: 30px;
+
+        .img {
+          width: 100%;
+          height: auto;
+          & > img {
+            width: 100%;
+            height: auto;
+            object-fit: cover;
+            padding: 1.5rem;
+            border-radius: 50px;
+          }
+        }
+        .content {
+          display: flex;
+          flex-direction: column;
+          gap: 16px;
+          color: white;
+          padding: 1.5rem;
+          padding-top: 0;
+          h3 {
+            font-size: var(--sub-heading-font);
+          }
+        }
+      }
+    }
+  }
+
+  .sec_six {
+    position: relative;
+    background-color: white;
+    padding: var(--padding);
+
+    z-index: 2;
+    isolation: isolate;
+    transform: translateZ(0);
+    .emailer {
+      display: flex;
+      flex-direction: column;
+      gap: var(--margin-top);
+      align-items: flex-start;
+      background-color: var(--bg-color);
+      padding: 1.5rem;
+      border-radius: 35px;
+
+      .text {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        color: white;
+
+        h3 {
+          font-size: var(--body-font);
+        }
+        h2 {
+          font-size: var(--sub-heading-font);
+          font-family: var(--heading-font-family);
+        }
+      }
+      button {
+        background-color: var(--golden);
       }
     }
   }
