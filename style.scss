@@ -207,7 +207,8 @@ body {
   .sec_two {
     padding: var(--padding);
     background-color: white;
-    border-radius: 4rem 4rem 0 0;
+    // 4rem to 10rem from 320 to 1920
+    border-radius: clamp(4rem, 2.8rem + 6vw, 10rem) clamp(4rem, 2.8rem + 6vw, 10rem) 0 0;
     position: relative;
     z-index: 2;
     isolation: isolate;
@@ -218,6 +219,7 @@ body {
       flex-direction: column;
       justify-content: center;
       align-items: flex-start;
+      margin-top: var(--margin-top);
       // 16 to 30 px from 1440 to 320
       gap: clamp(1rem, 0.75rem + 1.25vw, 1.875rem);
 
@@ -230,6 +232,7 @@ body {
         h3 {
           font-size: var(--sub-heading-font);
           font-family: var(--heading-font-family);
+          font-weight: 500;
         }
         p {
           font-size: var(--body-font);
@@ -284,6 +287,7 @@ body {
           font-size: var(--sub-heading-font);
           font-family: var(--heading-font-family);
           color: var(--white);
+          font-weight: 500;
         }
         p {
           font-size: var(--body-font);
@@ -376,6 +380,7 @@ body {
           background: var(--bg-color);
           padding: 1.5rem;
           flex-direction: column;
+          justify-content: space-between;
           // width: 100%;
           border-radius: 35px;
           color: var(--white);
@@ -393,6 +398,7 @@ body {
             font-family: var(--heading-font-family);
             text-align: left;
             color: var(--white);
+            font-weight: 500;
 
             // min-height: calc(2 * 1.2em);
           }
@@ -530,11 +536,13 @@ body {
         h3 {
           font-size: var(--body-font);
           color: var(--white);
+          font-weight: 400;
         }
         h2 {
           font-size: var(--sub-heading-font);
           font-family: var(--heading-font-family);
           color: var(--white);
+          font-weight: 500;
         }
       }
       button {
@@ -601,9 +609,8 @@ body {
             flex: 1;
             min-width: 0;
             object-fit: contain;
-            max-width: 7rem;
+            max-width: clamp(7rem, 5.8rem + 6vw, 13rem);
           }
-
           & > p {
             flex: 2;
           }
@@ -623,7 +630,6 @@ body {
               font-size: var(--body-font);
               // font-weight: 600;
             }
-
             ul {
               list-style: none;
 
@@ -715,7 +721,7 @@ body {
     }
 
     footer {
-      height: 80vh;
+      height: 100vh;
 
       .footer_bg {
         .footer_content {
@@ -800,6 +806,8 @@ body {
         .footer_content {
           width: 100%;
           flex-direction: row;
+          margin-top: 5rem;
+
           justify-content: space-between;
           .logo_dec {
             max-width: 40%;
@@ -820,5 +828,3 @@ body {
   }
 }
 
-@media (min-width: 1440px) {
-}
