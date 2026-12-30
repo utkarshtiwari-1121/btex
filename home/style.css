@@ -666,7 +666,7 @@ body footer .footer_bg .footer_content .links .footer-col ul li a {
   }
   body header .desk .header_desk {
     z-index: 3;
-    height: auto;
+    height: 68px;
     margin: 0 auto;
     background: rgba(0, 0, 0, 0.534);
     backdrop-filter: blur(10px);
