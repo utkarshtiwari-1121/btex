@@ -124,7 +124,7 @@ body .bg_img .overlay {
 body .ham_menu {
   width: 20px;
 }
-body .ham_menu > img {
+body .ham_menu > a > img {
   width: 100%;
   -o-object-fit: cover;
      object-fit: cover;

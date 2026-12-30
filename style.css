@@ -86,7 +86,7 @@ body header .container .logo {
   width: 100%;
   height: auto;
 }
-body header .container .logo > img {
+body header .container .logo > a > img {
   height: 100%;
   -o-object-fit: cover;
      object-fit: cover;
