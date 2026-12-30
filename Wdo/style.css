@@ -58,8 +58,7 @@ body a {
 body h1,
 body h2,
 body h3,
-body h4,
-body h6 {
+body h4 {
   color: #2c2b2b;
 }
 body header {
@@ -184,6 +183,128 @@ body .hero_content .content_container .content button {
 }
 body .hero_content .content_container .content button > img {
   filter: invert(0);
+}
+body .sec_two {
+  position: relative;
+  background-color: white;
+  padding: var(--padding);
+  z-index: 2;
+  isolation: isolate;
+  transform: translateZ(0);
+  border-radius: clamp(4rem, 2.8rem + 6vw, 10rem) clamp(4rem, 2.8rem + 6vw, 10rem) 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--margin-top);
+}
+body .sec_two .text {
+  margin-top: var(--margin-top);
+}
+body .sec_two .cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: clamp(1.25rem, 1.1875rem + 0.3125vw, 1.5625rem);
+}
+body .sec_two .cards .card {
+  width: calc(33.33% - 2 * clamp(1.25rem, 1.1875rem + 0.3125vw, 1.5625rem) / 3);
+  display: flex;
+  flex-direction: column;
+  gap: var(--margin-top);
+  border-radius: 30px;
+  padding: 1.5rem;
+  background-color: var(--bg-color);
+}
+body .sec_two .cards .card .title {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+}
+body .sec_two .cards .card .title img {
+  width: 100%;
+  height: auto;
+  -o-object-fit: cover;
+     object-fit: cover;
+  flex: 1;
+}
+body .sec_two .cards .card .title h3 {
+  flex: 3;
+  color: var(--white);
+  font-family: var(--heading-font-family);
+  font-size: var(--sub-heading-font);
+  font-weight: 500;
+}
+body .sec_two .cards .card .dec p {
+  color: var(--white);
+  font-weight: 300;
+}
+body .sec_three {
+  position: relative;
+  background-color: white;
+  padding: var(--padding);
+  z-index: 2;
+  isolation: isolate;
+  transform: translateZ(0);
+  display: flex;
+  flex-direction: column;
+  gap: var(--margin-top);
+}
+body .sec_three > .text {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+body .sec_three > .text h2 {
+  font-size: var(--heading-font);
+  font-family: var(--heading-font-family);
+}
+body .sec_three .open_cards {
+  display: flex;
+  flex-direction: column;
+  gap: var(--margin-top);
+  position: relative;
+}
+body .sec_three .open_cards::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -20px;
+  width: 1px;
+  height: 100%;
+  background-color: var(--bg-color);
+}
+body .sec_three .open_cards .card {
+  display: flex;
+  gap: var(--margin-top);
+  align-items: center;
+}
+body .sec_three .open_cards .card .text {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  flex: 1;
+}
+body .sec_three .open_cards .card .text .heading h3 {
+  font-size: var(--sub-heading-font);
+  font-family: var(--heading-font-family);
+  margin-bottom: 10px;
+}
+body .sec_three .open_cards .card .text .heading h5 {
+  font-size: var(--body-font);
+}
+body .sec_three .open_cards .card .text .para p {
+  margin-bottom: 13px;
+}
+body .sec_three .open_cards .card .img {
+  flex: 1.5;
+  width: 100%;
+}
+body .sec_three .open_cards .card .img img {
+  width: 100%;
+  aspect-ratio: 16/9;
+  max-height: 20rem;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 30px;
 }
 body .sec_six {
   position: relative;
